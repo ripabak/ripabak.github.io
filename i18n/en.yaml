@@ -4,3 +4,7 @@ see_more_projects:
   other: "See More Projects"
 latest_posts:
   other: "Latest Posts"
+home_search_placeholder:
+  other: "Search this blog..."
+home_search_empty:
+  other: "No matching results"

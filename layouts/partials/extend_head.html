@@ -1,4 +1,8 @@
 {{- /* Partytown Configuration */ -}}
+{{- /* halaman search tidak pakai partytown: partytown.js mendeklarasikan global `e` dan
+        bentrok dengan `var e` UMD Fuse.js pada bundle search.js -> SyntaxError
+        (lihat: Identifier 'e' has already been declared). GA diganti gtag normal di halaman tsb. */ -}}
+{{- if ne .Layout "search" }}
 <script>
     partytown = {
         forward: ['dataLayer.push'],
@@ -6,8 +10,19 @@
 </script>
 {{- /* Inisialisasi Partytown (di-load dari static/~partytown/) */ -}}
 <script src="/~partytown/partytown.js"></script>
+{{- end }}
 
-{{- /* Google Analytics via Partytown */ -}}
+{{- /* Google Analytics */ -}}
+{{- if eq .Layout "search" }}
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KW9C5SLVWR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KW9C5SLVWR');
+</script>
+{{- else }}
+{{- /* via Partytown (biar ga nge-block render) */ -}}
 <script type="text/partytown" async src="https://www.googletagmanager.com/gtag/js?id=G-KW9C5SLVWR"></script>
 <script type="text/partytown">
   window.dataLayer = window.dataLayer || [];
@@ -15,6 +30,7 @@
   gtag('js', new Date());
   gtag('config', 'G-KW9C5SLVWR');
 </script>
+{{- end }}
 
 {{- /* Agent Plug Chatbot Widget (muncul di semua halaman) */ -}}
 <script src="https://api.chatyourpage.com/api/public/widget.js" data-agent-id="1" data-token="q7zR2Wr77vdY29Mgy6TgBbGxNTadqjyssFoCX0PjFko" data-base-url="https://api.chatyourpage.com"></script>

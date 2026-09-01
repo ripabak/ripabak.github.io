@@ -4,3 +4,7 @@ see_more_projects:
   other: "Lihat Proyek Lainnya"
 latest_posts:
   other: "Tulisan Terbaru"
+home_search_placeholder:
+  other: "Cari tulisan di blog ini..."
+home_search_empty:
+  other: "Nggak ada hasil yang cocok"
