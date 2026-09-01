@@ -1,7 +1,7 @@
 ---
 title: "Choosing the RAG Pattern for ChatYourPage"
 date: 2026-08-25T12:00:00+07:00
-tags: ["Projects", "AI", "LLM", "Agent", "RAG"]
+tags: ["AI", "LLM", "Agent", "RAG"]
 author: "Me"
 showToc: true
 TocOpen: false

@@ -166,14 +166,16 @@ Comments use **Giscus** (backed by GitHub Discussions on this repo).
 
 - **First-person, conversational, personal.** Write like you're talking to a friend over coffee.
 - **Casual & informal.** No academic or corporate tone. Short sentences. Natural flow.
+- **No dashes.** Never use em dashes (—), en dashes (–), or hyphens (-) as punctuation or emphasis (e.g. "context window — yang membengkak"). Replace with commas, periods, or start a new sentence. Dash-heavy text reads like AI-generated writing. Hyphens inside compound words ("battle-tested", "output-nya") are fine.
 - **Code-switching in Indonesian is normal and encouraged.** English technical terms, filler phrases like "btw", "so far", "at least", "it should be make sense" belong in Indonesian posts.
 - **Self-deprecating humor** and personal anecdotes. Don't take yourself too seriously.
 - **Reflective.** Include why you built something, what you learned, what you'd do differently.
+- **Full style reference.** See `WRITING-STYLE.md` (repo root) for the complete style guide with examples.
 - **Close with a friendly sign-off.** "Makasih udah baca, semoga membantu :)" / "Thank you for reading :)"
 
 ### Indonesian Style
 
-- **Pronouns:** `aku` (I), `kamu` (you) – casual; `saya`, `anda` also appear but `aku`/`kamu` dominates.
+- **Pronouns:** `aku` (I), `kamu` (you), casual; `saya`, `anda` also appear but `aku`/`kamu` dominates.
 - **Colloquial particles:** `dong`, `nih`, `ya`, `sih`, `deh`, `kan`, `lho`, `wkwk`, `kok`
 - **Opening phrases:** "Jadi gini...", "Beberapa waktu yang lalu, aku..."
 - **Mid-sentence English:** "sounds impossible right?", "it should be make sense right (?)", "so disturbing", "its okay", "whatt? how?"
@@ -193,10 +195,10 @@ Comments use **Giscus** (backed by GitHub Discussions on this repo).
 
 ### Recommended Post Structure
 
-1. **Personal hook/story** – Why this matters to you, how you got into it (1-2 short paragraphs)
-2. **What you built / discovered** – The core content, problem statement
-3. **How it works / Features / Steps** – With code blocks, screenshots, or numbered steps
-4. **Reflection / Closing** – What you took away, link to GitHub/tool, friendly sign-off
+1. **Personal hook/story:** Why this matters to you, how you got into it (1-2 short paragraphs)
+2. **What you built / discovered:** The core content, problem statement
+3. **How it works / Features / Steps:** With code blocks, screenshots, or numbered steps
+4. **Reflection / Closing:** What you took away, link to GitHub/tool, friendly sign-off
 
 ### Content Type Patterns
 
@@ -258,12 +260,13 @@ Tags generate listing pages at `/tags/{tagname}/` (or `/en/tags/{tagname}/`).
 2. [ ] Run `hugo new --kind post content/posts/{slug}.md`
 3. [ ] Edit the `.md` file: set `title`, `description`, `tags`, real `date`, `draft: false`
 4. [ ] Write the Indonesian body following the style guide above
-5. [ ] Copy `.md` → `.en.md` and translate naturally
-6. [ ] Fix `editPost.URL` in `.en.md` to point to the `.md` file
-7. [ ] Create `assets/images/{slug}/` and add images
-8. [ ] Set `cover.image` in frontmatter (if applicable)
-9. [ ] Verify `date` matches, `tags` match, slug matches across both files
-10. [ ] Run `hugo server` and test both `/posts/{slug}/` and `/en/posts/{slug}/`
+5. [ ] No dashes (`—`/`–`/`-`) used as punctuation anywhere in the post, both language versions
+6. [ ] Copy `.md` → `.en.md` and translate naturally
+7. [ ] Fix `editPost.URL` in `.en.md` to point to the `.md` file
+8. [ ] Create `assets/images/{slug}/` and add images
+9. [ ] Set `cover.image` in frontmatter (if applicable)
+10. [ ] Verify `date` matches, `tags` match, slug matches across both files
+11. [ ] Run `hugo server` and test both `/posts/{slug}/` and `/en/posts/{slug}/`
 
 ---
 

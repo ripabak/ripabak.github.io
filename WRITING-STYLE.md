@@ -80,7 +80,7 @@ Aturan: English dipakai buat **istilah teknis**, **filler**, dan **komentar dada
 2. **Spasi antara prefiks `di-` dan kata kerja** — "di simpan", "di akses", "di putar", "di palak", "di ancam".
 3. **`nya` nempel setelah kata** — "jawaban nya", "sederhana nya", "cara nya", "hasil video nya".
 4. **Ellipsis tiga titik / dua titik** — "jadi gini..", "but wait..", "hmm…", "…".
-5. **Em dash** — "—" buat jeda atau penekanan.
+5. **Tanpa dash** — jangan pakai em dash (—), en dash (–), apalagi hyphen (-) sebagai tanda jeda atau penekanan. Ganti dengan koma, titik, atau mulai kalimat baru. Tulisan yang penuh dash itu ciri khas tulisan AI.
 6. **Tawa tertulis** — `wkwk`, `hehe`, `lol`, `haha`.
 
 ### 2.5 Pola Pembukaan (Opening Hooks)
@@ -119,6 +119,7 @@ Aturan: English dipakai buat **istilah teknis**, **filler**, dan **komentar dada
   - "Crazy, right?"
   - "By the way, my iPhone has 64 GB storage."
 - Marker kasual yang sama: `haha`, `lol`, `hehe`, `by the way`.
+- **No dashes** — jangan pakai `—` / `–` / `-` sebagai tanda jeda di naskah Inggris juga; ganti dengan koma, titik, atau pisah jadi kalimat baru.
 - Struktur sama persis dengan versi Indonesia; yang berubah cuma bahasa.
 
 ---
@@ -166,6 +167,7 @@ Aturan: English dipakai buat **istilah teknis**, **filler**, dan **komentar dada
 
 ### DON'T ❌
 - Jangan nadanya kaku/akademik/korporat.
+- **Jangan pakai dash (`—`, `–`, atau `-`) sebagai tanda baca jeda/penekanan.** Ganti dengan koma, titik, atau kalimat baru. Naskah yang penuh dash kedengeran banget kayak AI.
 - Jangan bahasa terlalu sempurna — kesalahan kecil yang sengaja (ejaan kasual) itu bagian dari karakter.
 - Jangan translate literal di versi English.
 - Jangan lupa link GitHub/produk kalau post tentang project.
@@ -196,6 +198,7 @@ Aturan: English dipakai buat **istilah teknis**, **filler**, dan **komentar dada
 - [ ] Bahasa Indonesia: `aku`/`kamu` + partikel kasual + sisipan English + `(?)`
 - [ ] Ada struktur jelas: hook → konten → penutup refleksi
 - [ ] Formatting: bold untuk fitur/UI, code untuk perintah, gambar dengan alt text
+- [ ] Nggak ada dash (`—`/`–`/`-`) sebagai tanda jeda di seluruh isi post, termasuk versi `.en.md`
 - [ ] Sign-off: "Makasih udah baca, semoga membantu :)" (atau variasi)
 - [ ] Versi `.en.md`: natural English, bukan terjemahan harfiah
 - [ ] Frontmatter mengikuti `archetypes/post.md` (slug sama, date sama, tags sama di kedua bahasa)
